@@ -299,12 +299,12 @@
     {
       "type": "neu",
       "tag": "市场资讯",
-      "text": "<strong>Baltic Dry Index Falls on Friday, But Rises 4.6% This Week</strong>。The Baltic Dry index decreased 0.5% to 3,137 on Friday, but rose 4.6% for the week. The capesize index, which typically transports 150,000-metric-ton cargoes including iron ore and coal, fell 1.5% to"
+      "text": "<strong>Baltic Dry Index falls to 3049 down 30 points</strong>。Today, Tuesday, December 1 2026, the Baltic Dry Index decreased by 30 points, reaching 3049 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported c"
     },
     {
       "type": "neu",
       "tag": "市场资讯",
-      "text": "<strong>Dirty freight stabilises as the market seeks a new equilibrium</strong>。Dirty tanker rates rebounded across midsize segments this week, led by surging USG Aframax demand, while MEG VLCCs traded sideways amid looser regional tonnage. Conversely, clean product markets weake"
+      "text": "<strong>Dry Bulk Shipping: Net Fleet Growth To Reach 4% in 2026</strong>。The dry bulk fleet is expected to post significant growth during 2026. In a recent report, shipbroker Banchero Costa said that “the dry bulk spot market was mixed in Oct 2026. Between 25 Sep and 30 Oc"
     }
   ],
   "views": [
@@ -325,8 +325,8 @@
     }
   ],
   "fuel": {
-    "ifo380_avg": 675.2,
-    "vlsfo_avg": 877.7,
+    "ifo380_avg": 671.9,
+    "vlsfo_avg": 874.2,
     "mgo_avg": null,
     "fresh_count": 189
   },
