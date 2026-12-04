@@ -299,12 +299,12 @@
     {
       "type": "neu",
       "tag": "市场资讯",
-      "text": "<strong>Pacific Capesize Recovery Narrows the Atlantic Premium</strong>。A Pacific-driven rebound propelled Capesize earnings higher in Week 48. The C5 West Australia–China route posted an 11.2% gain from its 20 November close to settle at $16.01/t, whereas C3 Brazil–China"
+      "text": "<strong>Baltic Dry Index Hits Over 2-Month High</strong>。The Baltic Exchange’s dry bulk freight index, which tracks rates for ships carrying dry bulk commodities, advanced for a second session on Thursday, rising by 2.8% to its highest since September 28 at"
     },
     {
       "type": "neu",
       "tag": "市场资讯",
-      "text": "<strong>Baltic Dry Index Rises to Near 1-Week High</strong>。The Baltic Exchange’s dry bulk freight index, which tracks rates for ships carrying dry bulk commodities, halted a three-day losing streak on Wednesday, surging by 3% to its highest since November 26"
+      "text": "<strong>Baltic Dry Index climbs to 3229 up 89 points</strong>。Today, Thursday, December 3 2026, the Baltic Dry Index climbed 89 points, 3229 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as"
     }
   ],
   "views": [
@@ -325,8 +325,8 @@
     }
   ],
   "fuel": {
-    "ifo380_avg": 669.5,
-    "vlsfo_avg": 873.3,
+    "ifo380_avg": 677.6,
+    "vlsfo_avg": 885.3,
     "mgo_avg": null,
     "fresh_count": 189
   },
