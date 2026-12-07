@@ -1,0 +1,313 @@
+{
+  "report_type": "cyclone",
+  "slug": "cyclone",
+  "date": "2026-12-07",
+  "type_zh": "全球热带气旋预警日报",
+  "type_en": "Global Tropical Cyclone Alert",
+  "headline": {
+    "zh": "5 个活跃热带系统",
+    "en": "5 active tropical system(s)"
+  },
+  "keywords": "台风,热带气旋,飓风,台风路径,航线避台,tropical cyclone,typhoon,hurricane,storm track",
+  "summary_zh": "2026-12-07 全球活跃热带系统 5 个。下方为各系统位置、强度、最近航线与航运影响,供避台航线规划。",
+  "summary_en": "On 2026-12-07, 5 active tropical system(s) are tracked. Position, intensity, the nearest shipping route and impact for each are summarized below for voyage avoidance.",
+  "sections": [
+    {
+      "kind": "cards",
+      "title_zh": "活跃系统概览",
+      "title_en": "Active Systems",
+      "items": [
+        {
+          "label": {
+            "zh": "活跃系统",
+            "en": "Active systems"
+          },
+          "value": "5",
+          "sub": {
+            "zh": "个",
+            "en": ""
+          },
+          "direction": "neu"
+        },
+        {
+          "label": {
+            "zh": "台风/飓风级",
+            "en": "Typhoon/Hurricane"
+          },
+          "value": "0",
+          "sub": {
+            "zh": "个",
+            "en": ""
+          },
+          "direction": "up"
+        },
+        {
+          "label": {
+            "zh": "最强风速",
+            "en": "Peak wind"
+          },
+          "value": "89",
+          "sub": {
+            "zh": "kn",
+            "en": "kn"
+          },
+          "direction": "dn"
+        },
+        {
+          "label": {
+            "zh": "预报路径点",
+            "en": "Forecast pts"
+          },
+          "value": "12",
+          "sub": {
+            "zh": "个",
+            "en": ""
+          },
+          "direction": "neu"
+        }
+      ]
+    },
+    {
+      "kind": "notes",
+      "title_zh": "各系统详情与航运影响",
+      "title_en": "Storm Details & Shipping Impact",
+      "items": [
+        {
+          "type": "neu",
+          "tag": {
+            "zh": "热带系统 · BERTRAND",
+            "en": "Tropical system · BERTRAND"
+          },
+          "text": {
+            "zh": "<strong>中心 -5.3°N, 84.8°E，中心风速约 89.0 节（二级飓风/台风），气压 968.0 hPa。</strong>移动方向/速度：W / 4 kn。最近航线：新加坡/马六甲（约 1222 海里）。建议受影响航线船舶提前绕避，留足安全余量。",
+            "en": "<strong>Centre -5.3°N, 84.8°E, max wind ~89.0 kn (二级飓风/台风), pressure 968.0 hPa.</strong> Movement: W / 4 kn. Nearest route: 新加坡/马六甲 (~1222 nm). Vessels on affected routes should divert early and keep ample margin."
+          }
+        },
+        {
+          "type": "neu",
+          "tag": {
+            "zh": "热带系统 · Xavier",
+            "en": "Tropical system · Xavier"
+          },
+          "text": {
+            "zh": "<strong>中心 -11.6°N, -167.6°E，中心风速约 40.0 节（亚热带风暴），气压 1005.0 hPa。</strong>移动方向/速度：WNW / 8 kn。最近航线：西太平洋（约 3303 海里）。建议受影响航线船舶提前绕避，留足安全余量。",
+            "en": "<strong>Centre -11.6°N, -167.6°E, max wind ~40.0 kn (亚热带风暴), pressure 1005.0 hPa.</strong> Movement: WNW / 8 kn. Nearest route: 西太平洋 (~3303 nm). Vessels on affected routes should divert early and keep ample margin."
+          }
+        },
+        {
+          "type": "neu",
+          "tag": {
+            "zh": "热带系统 · 96S",
+            "en": "Tropical system · 96S"
+          },
+          "text": {
+            "zh": "<strong>中心 -13.8°N, 88.6°E，中心风速约 25.0 节。</strong>移动方向/速度：WSW / 8 kn。最近航线：新加坡/马六甲（约 1298 海里）。建议受影响航线船舶提前绕避，留足安全余量。",
+            "en": "<strong>Centre -13.8°N, 88.6°E, max wind ~25.0 kn.</strong> Movement: WSW / 8 kn. Nearest route: 新加坡/马六甲 (~1298 nm). Vessels on affected routes should divert early and keep ample margin."
+          }
+        },
+        {
+          "type": "neu",
+          "tag": {
+            "zh": "热带系统 · 98S",
+            "en": "Tropical system · 98S"
+          },
+          "text": {
+            "zh": "<strong>中心 -7.1°N, 77.6°E，中心风速约 22.7 节。</strong>移动方向/速度：— / —。最近航线：孟加拉湾（约 1464 海里）。建议受影响航线船舶提前绕避，留足安全余量。",
+            "en": "<strong>Centre -7.1°N, 77.6°E, max wind ~22.7 kn.</strong> Movement: — / —. Nearest route: 孟加拉湾 (~1464 nm). Vessels on affected routes should divert early and keep ample margin."
+          }
+        },
+        {
+          "type": "neu",
+          "tag": {
+            "zh": "热带系统 · 97S",
+            "en": "Tropical system · 97S"
+          },
+          "text": {
+            "zh": "<strong>中心 -6.9°N, 67.2°E，中心风速约 20.0 节。</strong>移动方向/速度：E / 2 kn。最近航线：阿拉伯海（约 1321 海里）。建议受影响航线船舶提前绕避，留足安全余量。",
+            "en": "<strong>Centre -6.9°N, 67.2°E, max wind ~20.0 kn.</strong> Movement: E / 2 kn. Nearest route: 阿拉伯海 (~1321 nm). Vessels on affected routes should divert early and keep ample margin."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "title_zh": "预报路径",
+      "title_en": "Forecast Track",
+      "columns": [
+        {
+          "zh": "系统",
+          "en": "Storm"
+        },
+        {
+          "zh": "序号",
+          "en": "#",
+          "num": true
+        },
+        {
+          "zh": "时间",
+          "en": "Time"
+        },
+        {
+          "zh": "纬度/经度",
+          "en": "Lat/Lon"
+        },
+        {
+          "zh": "风速(kn)",
+          "en": "Wind",
+          "num": true
+        }
+      ],
+      "rows": [
+        [
+          "Xavier",
+          {
+            "v": "1"
+          },
+          "2026-11-22T18:00:00+00:00",
+          "-12.2 / -168.4",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ],
+        [
+          "Xavier",
+          {
+            "v": "2"
+          },
+          "2026-11-23T00:00:00+00:00",
+          "-12.4 / -168.7",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ],
+        [
+          "Xavier",
+          {
+            "v": "3"
+          },
+          "2026-11-23T06:00:00+00:00",
+          "-12.8 / -168.9",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ],
+        [
+          "Xavier",
+          {
+            "v": "4"
+          },
+          "2026-11-23T12:00:00+00:00",
+          "-12.8 / -169.7",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ],
+        [
+          "Xavier",
+          {
+            "v": "5"
+          },
+          "2026-11-23T18:00:00+00:00",
+          "-12.7 / -170.1",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ],
+        [
+          "Xavier",
+          {
+            "v": "6"
+          },
+          "2026-11-24T00:00:00+00:00",
+          "-12.6 / -170.6",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ],
+        [
+          "98S",
+          {
+            "v": "1"
+          },
+          "2026-11-22T18:00:00+00:00",
+          "-7.1 / 77.6",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ],
+        [
+          "98S",
+          {
+            "v": "2"
+          },
+          "2026-11-23T00:00:00+00:00",
+          "-7.6 / 78.2",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ],
+        [
+          "98S",
+          {
+            "v": "3"
+          },
+          "2026-11-23T06:00:00+00:00",
+          "-7.9 / 78.3",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ],
+        [
+          "98S",
+          {
+            "v": "4"
+          },
+          "2026-11-23T12:00:00+00:00",
+          "-8.2 / 78.2",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ],
+        [
+          "98S",
+          {
+            "v": "5"
+          },
+          "2026-11-23T18:00:00+00:00",
+          "-8.5 / 78.3",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ],
+        [
+          "98S",
+          {
+            "v": "6"
+          },
+          "2026-11-24T00:00:00+00:00",
+          "-8.7 / 78.6",
+          {
+            "v": "—",
+            "cls": ""
+          }
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "NAVGreen 气象",
+    "NHC",
+    "IBTrACS"
+  ]
+}
