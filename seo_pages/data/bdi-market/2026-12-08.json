@@ -294,12 +294,12 @@
     {
       "type": "neu",
       "tag": "市场资讯",
-      "text": "<strong>Baltic Dry Index falls to 3247 down 26 points</strong>。Today, Friday, December 11 2026, the Baltic Dry Index decreased by 26 points, reaching 3247 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported c"
+      "text": "<strong>Chinese Steel Exports Surge to Record High, Driving Global Seaborne Trade Growth</strong>。Global seaborne steel products exports continued to expand in 2026, driven primarily by China&#8217;s export surge, while Asian markets strengthened their position as the industry&#8217;s leading dest"
     },
     {
       "type": "neu",
       "tag": "市场资讯",
-      "text": "<strong>Baltic Dry Index Eases to 1-Week Low</strong>。The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, snapped a two-day advance on Thursday, dropping about 2.5% to its lowest since Dece"
+      "text": "<strong>Atlantic Mineral Flows Support Capesize Freight</strong>。Capesize freight remains firm heading into the final weeks of 2026, despite signs of oversupply in the global iron ore market. In Week 49, the BCI gained 277 points to reach 5,300, 28% above its 52-we"
     }
   ],
   "views": [
@@ -320,8 +320,8 @@
     }
   ],
   "fuel": {
-    "ifo380_avg": 662.5,
-    "vlsfo_avg": 869.3,
+    "ifo380_avg": 661.5,
+    "vlsfo_avg": 860.2,
     "mgo_avg": null,
     "fresh_count": 189
   },
