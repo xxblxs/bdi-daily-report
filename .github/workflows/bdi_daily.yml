@@ -14,6 +14,8 @@ jobs:
     steps:
       - name: Checkout 代码
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # 归档时需要与并发提交的其他主题快照查找共同祖先
 
       - name: 设置 Python 3.11
         uses: actions/setup-python@v5
@@ -27,6 +29,7 @@ jobs:
         run: playwright install chromium --with-deps
 
       - name: 执行日报脚本（BDI + 燃油）
+        id: report
         env:
           WECOM_WEBHOOK:    ${{ secrets.WECOM_WEBHOOK }}
           NAVGREEN_TOKEN:   ${{ secrets.NAVGREEN_TOKEN }}
@@ -60,13 +63,38 @@ jobs:
             LATEST=$(ls -1 seo_pages/data/$SLUG/*.json 2>/dev/null | sort | tail -1 | xargs -n1 basename | sed 's/.json//')
             [ -n "$LATEST" ] && URLS="$URLS https://www.navgreen.cn/reports/$SLUG/$LATEST/"
           done
-          [ -n "$URLS" ] && python seo_pages/publish.py out --urls $URLS || true
+          if [ -n "$URLS" ]; then python seo_pages/publish.py out --urls $URLS; fi
 
-      - name: 归档 SEO JSON 快照（回提交，供历史 hub/归档）
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "chore(seo): archive report json [skip ci]"
-          file_pattern: seo_pages/data/**/*.json
+      - name: 归档干散货和燃油快照，保留其他任务的并发提交
+        if: ${{ !cancelled() && steps.report.outcome == 'success' && github.ref_type == 'branch' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet || { echo "::error::暂存区已有其他变更"; exit 1; }
+          git add --ignore-removal -- ':(glob)seo_pages/data/bdi-market/????-??-??.json' \
+            ':(glob)seo_pages/data/bunker-fuel/????-??-??.json'
+          if git diff --cached --quiet; then exit 0; fi
+          snapshots=()
+          while IFS= read -r path; do snapshots+=("$path"); done < <(git diff --cached --name-only)
+          git commit -m "chore(seo): archive report json [skip ci]"
+
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin "$GITHUB_REF"
+            tip=$(git rev-parse FETCH_HEAD)
+            if git diff --quiet HEAD "$tip" -- "${snapshots[@]}"; then exit 0; fi
+            # 同期快照发生变化时不自动合并，以免把两份报告拼成一份。
+            if ! git merge-base --is-ancestor HEAD^ "$tip" ||
+               ! git diff --quiet HEAD^ "$tip" -- "${snapshots[@]}"; then
+              echo "::error::分支历史或同期快照已变更，已停止归档，请核对该期数据。"
+              exit 1
+            fi
+            git rebase "$tip"
+            if git push origin "HEAD:$GITHUB_REF"; then exit 0; fi
+            echo "归档推送失败 ($attempt/3)"
+          done
+          exit 1
 
       - name: 保存 HTML 报告为 Artifact
         uses: actions/upload-artifact@v4
