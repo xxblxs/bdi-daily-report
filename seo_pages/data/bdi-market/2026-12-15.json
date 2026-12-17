@@ -1,0 +1,355 @@
+{
+  "report_type": "bdi-market",
+  "date": "2026-12-15",
+  "headline": "BDI 3,223   ↓ 16  (-0.49%)",
+  "indices": {
+    "BDI": {
+      "val": 3223,
+      "pct": -0.4939796233405372,
+      "pct_str": "-0.49%",
+      "direction": "dn",
+      "prev": 3239,
+      "diff": -16
+    },
+    "BCI": {
+      "val": 5078,
+      "pct": -0.07870916961826052,
+      "pct_str": "-0.08%",
+      "direction": "dn",
+      "prev": 5082,
+      "diff": -4
+    },
+    "BPI": {
+      "val": 2374,
+      "pct": -2.3045267489711936,
+      "pct_str": "-2.30%",
+      "direction": "dn",
+      "prev": 2430,
+      "diff": -56
+    },
+    "BSI": {
+      "val": 1950,
+      "pct": -0.05125576627370579,
+      "pct_str": "-0.05%",
+      "direction": "dn",
+      "prev": 1951,
+      "diff": -1
+    },
+    "BHSI": {
+      "val": 1164,
+      "pct": -0.2570694087403599,
+      "pct_str": "-0.26%",
+      "direction": "dn",
+      "prev": 1167,
+      "diff": -3
+    }
+  },
+  "routes": {
+    "C5TC": {
+      "label": "C5TC 海岬型综合期租",
+      "sublabel": "Capesize 5TC",
+      "unit": "day",
+      "val": 46056,
+      "pct": -0.06726408748670992,
+      "pct_str": "-0.07%",
+      "direction": "dn"
+    },
+    "C8": {
+      "label": "C8 跨大西洋往返",
+      "sublabel": "Transatlantic round voyage",
+      "unit": "day",
+      "val": 54219,
+      "pct": -3.8772471013721943,
+      "pct_str": "-3.88%",
+      "direction": "dn"
+    },
+    "C9": {
+      "label": "C9 欧洲大陆及地中海至远东",
+      "sublabel": "Continent and Mediterranean to Far East",
+      "unit": "day",
+      "val": 80611,
+      "pct": -0.5821195565038294,
+      "pct_str": "-0.58%",
+      "direction": "dn"
+    },
+    "C10": {
+      "label": "C10 跨太平洋往返",
+      "sublabel": "Transpacific round voyage",
+      "unit": "day",
+      "val": 44927,
+      "pct": 0.8779414406322974,
+      "pct_str": "+0.88%",
+      "direction": "up"
+    },
+    "C14": {
+      "label": "C14 中国至巴西或西非往返",
+      "sublabel": "China to Brazil or West Africa and back",
+      "unit": "day",
+      "val": 38186,
+      "pct": 2.587110120087043,
+      "pct_str": "+2.59%",
+      "direction": "up"
+    },
+    "C16": {
+      "label": "C16 远东至大西洋",
+      "sublabel": "Far East to Atlantic",
+      "unit": "day",
+      "val": 20606,
+      "pct": -0.8277986331696987,
+      "pct_str": "-0.83%",
+      "direction": "dn"
+    },
+    "P5TC": {
+      "label": "P5TC 巴拿马型综合期租",
+      "sublabel": "Panamax 5TC",
+      "unit": "day",
+      "val": 21370,
+      "pct": -2.2773001646241084,
+      "pct_str": "-2.28%",
+      "direction": "dn"
+    },
+    "P3A_82": {
+      "label": "P3A_82 太平洋往返",
+      "sublabel": "Pacific round voyage",
+      "unit": "day",
+      "val": 22185,
+      "pct": -1.7101590536529174,
+      "pct_str": "-1.71%",
+      "direction": "dn"
+    },
+    "P5_82": {
+      "label": "P5_82 华南经印尼往返",
+      "sublabel": "South China via Indonesia",
+      "unit": "day",
+      "val": 25528,
+      "pct": -2.7615891517159943,
+      "pct_str": "-2.76%",
+      "direction": "dn"
+    },
+    "P6_82": {
+      "label": "P6_82 巴拿马型 P6 航线",
+      "sublabel": "Panamax P6",
+      "unit": "day",
+      "val": 18983,
+      "pct": -2.0232258064516127,
+      "pct_str": "-2.02%",
+      "direction": "dn"
+    },
+    "S11TC": {
+      "label": "S11TC 超灵便型综合期租",
+      "sublabel": "Supramax 11TC",
+      "unit": "day",
+      "val": 24652,
+      "pct": -0.040548211823858565,
+      "pct_str": "-0.04%",
+      "direction": "dn"
+    },
+    "S3TC_63": {
+      "label": "S3TC_63 超灵便型亚洲航线",
+      "sublabel": "Supramax Asia 3TC",
+      "unit": "day",
+      "val": 23666,
+      "pct": 0.17354497354497353,
+      "pct_str": "+0.17%",
+      "direction": "up"
+    },
+    "S2": {
+      "label": "S2 华北经澳洲或太平洋往返",
+      "sublabel": "North China Pacific round voyage",
+      "unit": "day",
+      "val": 23788,
+      "pct": 0.0,
+      "pct_str": "0.00%",
+      "direction": "neu"
+    },
+    "S8": {
+      "label": "S8 华南经印尼至印度东岸",
+      "sublabel": "South China via Indonesia to East Coast India",
+      "unit": "day",
+      "val": 27500,
+      "pct": -0.025448067764569017,
+      "pct_str": "-0.03%",
+      "direction": "dn"
+    },
+    "S10": {
+      "label": "S10 华南经印尼往返",
+      "sublabel": "South China via Indonesia",
+      "unit": "day",
+      "val": 19656,
+      "pct": 0.7689941556444171,
+      "pct_str": "+0.77%",
+      "direction": "up"
+    },
+    "HS7TC": {
+      "label": "HS7TC 小灵便型综合期租",
+      "sublabel": "Handysize 7TC",
+      "unit": "day",
+      "val": 20959,
+      "pct": -0.2047424054851919,
+      "pct_str": "-0.20%",
+      "direction": "dn"
+    },
+    "C2": {
+      "label": "C2 图巴朗至鹿特丹",
+      "sublabel": "Tubarão to Rotterdam",
+      "unit": "ton",
+      "val": 19.619,
+      "pct": -0.537389100126751,
+      "pct_str": "-0.54%",
+      "direction": "dn"
+    },
+    "C3": {
+      "label": "C3 图巴朗至青岛",
+      "sublabel": "Tubarão to Qingdao",
+      "unit": "ton",
+      "val": 34.141,
+      "pct": 0.9551126618960329,
+      "pct_str": "+0.96%",
+      "direction": "up"
+    },
+    "C5": {
+      "label": "C5 西澳至青岛",
+      "sublabel": "West Australia to Qingdao",
+      "unit": "ton",
+      "val": 14.745,
+      "pct": 0.27201632097925293,
+      "pct_str": "+0.27%",
+      "direction": "up"
+    },
+    "C7": {
+      "label": "C7 玻利瓦尔至鹿特丹",
+      "sublabel": "Bolívar to Rotterdam",
+      "unit": "ton",
+      "val": 22.625,
+      "pct": -2.267818574514033,
+      "pct_str": "-2.27%",
+      "direction": "dn"
+    },
+    "C17": {
+      "label": "C17 萨尔达尼亚湾至青岛",
+      "sublabel": "Saldanha Bay to Qingdao",
+      "unit": "ton",
+      "val": 25.81,
+      "pct": 0.29143190207887815,
+      "pct_str": "+0.29%",
+      "direction": "up"
+    }
+  },
+  "trend": [
+    {
+      "date": "2026-12-15",
+      "BDI": 3223,
+      "BCI": 5078,
+      "BPI": 2374
+    },
+    {
+      "date": "2026-12-14",
+      "BDI": 3239,
+      "BCI": 5082,
+      "BPI": 2430
+    },
+    {
+      "date": "2026-12-11",
+      "BDI": 3247,
+      "BCI": 5072,
+      "BPI": 2473
+    },
+    {
+      "date": "2026-12-10",
+      "BDI": 3273,
+      "BCI": 5116,
+      "BPI": 2521
+    },
+    {
+      "date": "2026-12-09",
+      "BDI": 3357,
+      "BCI": 5344,
+      "BPI": 2553
+    }
+  ],
+  "week_chg": {
+    "BDI": {
+      "pct": -3.3872901678657072,
+      "pct_str": "-3.39%"
+    },
+    "BCI": {
+      "pct": -4.512974802557353,
+      "pct_str": "-4.51%"
+    },
+    "BPI": {
+      "pct": -6.7190569744597255,
+      "pct_str": "-6.72%"
+    },
+    "BSI": {
+      "pct": 2.79388508170796,
+      "pct_str": "+2.79%"
+    },
+    "BHSI": {
+      "pct": 2.3746701846965697,
+      "pct_str": "+2.37%"
+    }
+  },
+  "market_analysis": [
+    {
+      "type": "bear",
+      "tag": "综合指数",
+      "text": "BDI 连续第四个交易日下跌，收于 3,223 点。与 12 月 14 日相比下跌 16 点，较 12 月 8 日下跌 3.39%。四个船型指数均收低，巴拿马型跌幅最大。"
+    },
+    {
+      "type": "bear",
+      "tag": "巴拿马型",
+      "text": "BPI 下跌 56 点至 2,374 点，跌幅为 2.30%。综合日租金 P5TC 下跌 498 美元至 21,370 美元。太平洋往返航线 P3A 日租金下降 386 美元至 22,185 美元。"
+    }
+  ],
+  "views": [
+    {
+      "shiptype": "CAPESIZE",
+      "title": "两大洋往返租金走势分化",
+      "text": "跨大西洋往返 C8 日租金下跌 2,187 美元，跨太平洋往返 C10 上涨 391 美元。综合日租金 C5TC 微跌 31 美元至 46,056 美元。"
+    },
+    {
+      "shiptype": "IRON ORE",
+      "title": "两条青岛航线运价上涨",
+      "text": "图巴朗至青岛 C3 每吨上涨 0.323 美元至 34.141 美元。西澳至青岛 C5 每吨上涨 0.040 美元至 14.745 美元。"
+    },
+    {
+      "shiptype": "SUPRAMAX / HANDYSIZE",
+      "title": "两类小船租金微跌",
+      "text": "超灵便型 S11TC 日租金下跌 10 美元至 24,652 美元。小灵便型 HS7TC 下跌 43 美元至 20,959 美元。"
+    }
+  ],
+  "fuel": null,
+  "sources": [
+    "Baltic Exchange",
+    "NAVGreen historical Baltic indices"
+  ],
+  "market_analysis_en": [
+    {
+      "type": "bear",
+      "tag": "Baltic Dry Index",
+      "text": "The BDI fell for a fourth consecutive session to 3,223, down 16 points from 14 December and 3.39% from 8 December. All four vessel indices fell, led by Panamax."
+    },
+    {
+      "type": "bear",
+      "tag": "Panamax",
+      "text": "The BPI lost 56 points, or 2.30%, to 2,374. P5TC earnings fell $498 to $21,370 per day. The P3A Pacific round voyage fell $386 to $22,185 per day."
+    }
+  ],
+  "views_en": [
+    {
+      "shiptype": "CAPESIZE",
+      "title": "Capesize rates diverge",
+      "text": "The transatlantic C8 fell $2,187 per day while the transpacific C10 rose $391. C5TC edged down $31 to $46,056 per day."
+    },
+    {
+      "shiptype": "IRON ORE",
+      "title": "Higher rates to Qingdao",
+      "text": "C3 from Tubarão rose $0.323 to $34.141 per tonne. C5 from West Australia rose $0.040 to $14.745 per tonne."
+    },
+    {
+      "shiptype": "SUPRAMAX / HANDYSIZE",
+      "title": "Small daily declines",
+      "text": "S11TC slipped $10 to $24,652 per day. HS7TC lost $43 to $20,959 per day."
+    }
+  ]
+}

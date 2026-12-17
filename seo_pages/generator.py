@@ -322,6 +322,12 @@ def card(key: str, d: dict) -> str:
 
 def en_drivers(p: dict) -> str:
     """Deterministic English market-driver commentary from the indices."""
+    if p.get("market_analysis_en"):
+        return "".join(
+            f'<div class="note {esc(item.get("type", "neu"))}">'
+            f'<span class="tag">{esc(item["tag"])}</span>{esc(item["text"])}</div>'
+            for item in p["market_analysis_en"]
+        )
     idx = p["indices"]
     def s(k):
         d = idx.get(k, {}); ps = d.get("pct_str", "n/a")
@@ -335,6 +341,12 @@ def en_drivers(p: dict) -> str:
 
 def en_views(p: dict) -> str:
     """Deterministic English per-shiptype outlook."""
+    if p.get("views_en"):
+        return "".join(
+            f'<div class="view"><div class="st">{esc(item["shiptype"])}</div>'
+            f'<div class="ti">{esc(item["title"])}</div><div>{esc(item["text"])}</div></div>'
+            for item in p["views_en"]
+        )
     idx = p["indices"]
     def block(label, k):
         d = idx.get(k, {})

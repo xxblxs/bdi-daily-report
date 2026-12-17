@@ -1,0 +1,41 @@
+name: Publish archived BDI pages only
+
+on:
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: '已归档的交易日，多个日期用英文逗号分隔，例如 2026-12-15,2026-12-16'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-bdi-website
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'oss2>=2.18.0'
+      - name: Build reports from the full archive
+        run: python seo_pages/build_index.py out --site https://www.navgreen.cn
+      - name: Publish selected BDI pages, archive and sitemap to OSS
+        env:
+          REPORT_DATES: ${{ inputs.dates }}
+          OSS_ENDPOINT: ${{ secrets.OSS_ENDPOINT }}
+          OSS_BUCKET: ${{ secrets.OSS_BUCKET }}
+          OSS_AK_ID: ${{ secrets.OSS_AK_ID }}
+          OSS_AK_SECRET: ${{ secrets.OSS_AK_SECRET }}
+        run: python seo_pages/publish_bdi_website.py out --dates "$REPORT_DATES" --publish
