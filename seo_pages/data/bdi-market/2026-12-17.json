@@ -1,0 +1,333 @@
+{
+  "report_type": "bdi-market",
+  "date": "2026-12-17",
+  "headline": "BDI ↓0.6%",
+  "indices": {
+    "BDI": {
+      "val": 3173.0,
+      "prev": 3193.0,
+      "diff": -20.0,
+      "pct": -0.6263701847792045,
+      "pct_str": "-0.6%",
+      "direction": "dn"
+    },
+    "BCI": {
+      "val": 5012.0,
+      "prev": 5033.0,
+      "diff": -21.0,
+      "pct": -0.4172461752433936,
+      "pct_str": "-0.4%",
+      "direction": "dn"
+    },
+    "BPI": {
+      "val": 2308.0,
+      "prev": 2333.0,
+      "diff": -25.0,
+      "pct": -1.0715816545220747,
+      "pct_str": "-1.1%",
+      "direction": "dn"
+    },
+    "BSI": {
+      "val": 1930.0,
+      "prev": 1946.0,
+      "diff": -16.0,
+      "pct": -0.8221993833504625,
+      "pct_str": "-0.8%",
+      "direction": "dn"
+    },
+    "BHSI": {
+      "val": 1156.0,
+      "prev": 1161.0,
+      "diff": -5.0,
+      "pct": -0.4306632213608958,
+      "pct_str": "-0.4%",
+      "direction": "dn"
+    }
+  },
+  "routes": {
+    "C5TC": {
+      "label": "5TC 平均 (Cape综合)",
+      "sublabel": "海岬型综合期租",
+      "unit": "day",
+      "val": 45456.0,
+      "pct": -0.4097013780864535,
+      "pct_str": "-0.4%",
+      "direction": "dn"
+    },
+    "C8": {
+      "label": "C8 跨大西洋往返",
+      "sublabel": "鹿特丹/直布罗陀 round",
+      "unit": "day",
+      "val": 49750.0,
+      "pct": -3.1630170316301705,
+      "pct_str": "-3.2%",
+      "direction": "dn"
+    },
+    "C9": {
+      "label": "C9 大陆→远东",
+      "sublabel": "单程至中国/日本",
+      "unit": "day",
+      "val": 78667.0,
+      "pct": -0.42908133559476497,
+      "pct_str": "-0.4%",
+      "direction": "dn"
+    },
+    "C10": {
+      "label": "C10 太平洋往返",
+      "sublabel": "中国/日本 round",
+      "unit": "day",
+      "val": 45241.0,
+      "pct": 0.3259857187208941,
+      "pct_str": "+0.3%",
+      "direction": "up"
+    },
+    "C14": {
+      "label": "C14 中国→巴西往返",
+      "sublabel": "China-Brazil round",
+      "unit": "day",
+      "val": 39177.0,
+      "pct": 0.6603288797533402,
+      "pct_str": "+0.7%",
+      "direction": "up"
+    },
+    "C16": {
+      "label": "C16 远东→大陆回程",
+      "sublabel": "backhaul",
+      "unit": "day",
+      "val": 20250.0,
+      "pct": -0.6525045380954717,
+      "pct_str": "-0.7%",
+      "direction": "dn"
+    },
+    "P5TC": {
+      "label": "P5TC Panamax综合",
+      "sublabel": "巴拿马型综合期租",
+      "unit": "day",
+      "val": 20771.0,
+      "pct": -1.0716326919413222,
+      "pct_str": "-1.1%",
+      "direction": "dn"
+    },
+    "P4TC": {
+      "label": "P4TC Panamax综合",
+      "sublabel": "",
+      "unit": "day",
+      "val": 20771.0,
+      "pct": -1.0716326919413222,
+      "pct_str": "-1.1%",
+      "direction": "dn"
+    },
+    "P5_82": {
+      "label": "P5 航线 (82K)",
+      "sublabel": "",
+      "unit": "day",
+      "val": 24406.0,
+      "pct": -2.6369330195077194,
+      "pct_str": "-2.6%",
+      "direction": "dn"
+    },
+    "S3TC_63": {
+      "label": "S3TC 63K综合",
+      "sublabel": "灵便型综合期租",
+      "unit": "day",
+      "val": 23600.0,
+      "pct": -0.47233468286099867,
+      "pct_str": "-0.5%",
+      "direction": "dn"
+    },
+    "S10TC": {
+      "label": "S10TC Supramax综合",
+      "sublabel": "",
+      "unit": "day",
+      "val": 24401.0,
+      "pct": -0.7766753415744958,
+      "pct_str": "-0.8%",
+      "direction": "dn"
+    },
+    "S2": {
+      "label": "S2 航线",
+      "sublabel": "",
+      "unit": "day",
+      "val": 23681.0,
+      "pct": -0.44980662518917097,
+      "pct_str": "-0.4%",
+      "direction": "dn"
+    },
+    "S8": {
+      "label": "S8 航线",
+      "sublabel": "",
+      "unit": "day",
+      "val": 27500.0,
+      "pct": -0.43807248108323377,
+      "pct_str": "-0.4%",
+      "direction": "dn"
+    },
+    "S10": {
+      "label": "S10 航线",
+      "sublabel": "",
+      "unit": "day",
+      "val": 19581.0,
+      "pct": -0.57377881588301,
+      "pct_str": "-0.6%",
+      "direction": "dn"
+    },
+    "HS7TC": {
+      "label": "HS7TC Handysize综合",
+      "sublabel": "小灵便型综合期租",
+      "unit": "day",
+      "val": 20810.0,
+      "pct": -0.41632770254103457,
+      "pct_str": "-0.4%",
+      "direction": "dn"
+    },
+    "C2": {
+      "label": "C2 图巴朗→鹿特丹",
+      "sublabel": "铁矿石 大西洋线",
+      "unit": "ton",
+      "val": 19.338,
+      "pct": -0.09299442033478343,
+      "pct_str": "-0.1%",
+      "direction": "dn"
+    },
+    "C3": {
+      "label": "C3 图巴朗→青岛",
+      "sublabel": "铁矿石 巴西→中国",
+      "unit": "ton",
+      "val": 34.491,
+      "pct": 0.3958666860719045,
+      "pct_str": "+0.4%",
+      "direction": "up"
+    },
+    "C5": {
+      "label": "C5 西澳→青岛",
+      "sublabel": "铁矿石 太平洋线",
+      "unit": "ton",
+      "val": 14.9,
+      "pct": 0.709699222710378,
+      "pct_str": "+0.7%",
+      "direction": "up"
+    },
+    "C7": {
+      "label": "C7 玻利瓦尔→鹿特丹",
+      "sublabel": "煤炭航线",
+      "unit": "ton",
+      "val": 21.4,
+      "pct": -1.8618728790241326,
+      "pct_str": "-1.9%",
+      "direction": "dn"
+    },
+    "C17": {
+      "label": "C17 萨尔达尼亚→青岛",
+      "sublabel": "铁矿石 南非→中国",
+      "unit": "ton",
+      "val": 25.93,
+      "pct": 0.17384585667374214,
+      "pct_str": "+0.2%",
+      "direction": "up"
+    }
+  },
+  "trend": [
+    {
+      "date": "2026-12-17",
+      "BDI": 3173.0,
+      "BCI": 5012.0,
+      "BPI": 2308.0
+    },
+    {
+      "date": "2026-12-16",
+      "BDI": 3193.0,
+      "BCI": 5033.0,
+      "BPI": 2333.0
+    },
+    {
+      "date": "2026-12-15",
+      "BDI": 3223.0,
+      "BCI": 5078.0,
+      "BPI": 2374.0
+    },
+    {
+      "date": "2026-12-14",
+      "BDI": 3239.0,
+      "BCI": 5082.0,
+      "BPI": 2430.0
+    },
+    {
+      "date": "2026-12-11",
+      "BDI": 3247.0,
+      "BCI": 5072.0,
+      "BPI": 2473.0
+    }
+  ],
+  "week_chg": {
+    "BDI": {
+      "pct": -2.279026793963659,
+      "pct_str": "-2.3%"
+    },
+    "BCI": {
+      "pct": -1.1829652996845426,
+      "pct_str": "-1.2%"
+    },
+    "BPI": {
+      "pct": -6.672058228871816,
+      "pct_str": "-6.7%"
+    },
+    "BSI": {
+      "pct": -1.0256410256410255,
+      "pct_str": "-1.0%"
+    },
+    "BHSI": {
+      "pct": -0.6018916595012898,
+      "pct_str": "-0.6%"
+    }
+  },
+  "market_analysis": [
+    {
+      "type": "bear",
+      "tag": "利空 · Capesize",
+      "text": "<strong>C5 西澳→青岛 今日 +0.7%</strong>，海岬型市场走弱（BCI -0.4%，收于 5012 点）。大西洋与太平洋航线走势较为一致（C3 +0.4%，C5 +0.7%）。 BCI 近 5 日累计 -1.2%，周线横盘震荡。"
+    },
+    {
+      "type": "bear",
+      "tag": "利空 · Panamax",
+      "text": "<strong>BPI 今日 -1.1%，近 5 日 -6.7%。</strong>2026 年新船交付压力显著高于往年（约 1,500–1,600 万 DWT，较往年翻近 50%），供给端持续偏松；需求侧重点关注煤炭与粮食贸易量变化，以及太平洋地区租家询盘动向。"
+    },
+    {
+      "type": "neu",
+      "tag": "市场资讯",
+      "text": "<strong>Baltic Dry Index Falls for 6th Day</strong>。The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, extended its decline into a sixth consecutive session on Thursday, falling by 0.6%"
+    },
+    {
+      "type": "neu",
+      "tag": "市场资讯",
+      "text": "<strong>Baltic Dry Index falls to 3173 down 20 points</strong>。Today, Thursday, December 17 2026, the Baltic Dry Index decreased by 20 points, reaching 3173 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported"
+    }
+  ],
+  "views": [
+    {
+      "shiptype": "",
+      "title": "",
+      "text": "BCI 今日 -0.4%，近 5 日 -1.2%。关注中国铁矿石到港量及钢厂开工率变化。"
+    },
+    {
+      "shiptype": "",
+      "title": "",
+      "text": "BPI 今日 -1.1%，近 5 日 -6.7%。2026 年新船交付压力显著高于往年，供给端偏松；关注煤炭和粮食贸易量变化。"
+    },
+    {
+      "shiptype": "",
+      "title": "",
+      "text": "BSI -0.8%，BHSI -0.4%。次要散货需求受贸易政策不确定性压制，转机在于 Q2 南半球粮食出口旺季启动。"
+    }
+  ],
+  "fuel": {
+    "ifo380_avg": 652.2,
+    "vlsfo_avg": 859.8,
+    "mgo_avg": null,
+    "fresh_count": 191
+  },
+  "sources": [
+    "Baltic Exchange",
+    "Hellenic Shipping News",
+    "Splash247"
+  ]
+}
