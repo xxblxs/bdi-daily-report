@@ -1,0 +1,667 @@
+{
+  "report_type": "bunker-fuel",
+  "slug": "bunker-fuel",
+  "date": "2026-12-19",
+  "type_zh": "全球船用燃油日报",
+  "type_en": "Global Bunker Fuel Report",
+  "headline": {
+    "zh": "IFO380 均价 $666.0/吨 · VLSFO $860.9 · LSMGO $1284.4",
+    "en": "IFO380 avg $666.0/t · VLSFO $860.9 · LSMGO $1284.4"
+  },
+  "keywords": "船用燃油,燃油价格,IFO380,VLSFO,LSMGO,加油港,bunker price,marine fuel,scrubber spread",
+  "summary_zh": "2026-12-19 全球船用燃油均价：IFO380 $666.0/吨、VLSFO $860.9、LSMGO $1284.4;VLSFO−IFO380 脱硫塔价差约 $161.0/吨。下表为关键港口价格。",
+  "summary_en": "On 2026-12-19, global bunker averages: IFO380 $666.0/t, VLSFO $860.9/t, LSMGO $1284.4/t, scrubber spread ~$161.0/t. Key-port prices below.",
+  "sections": [
+    {
+      "kind": "cards",
+      "title_zh": "全球均价概览",
+      "title_en": "Global Averages (USD/t)",
+      "items": [
+        {
+          "label": {
+            "zh": "IFO380 均价",
+            "en": "IFO380 avg"
+          },
+          "value": "$666.0",
+          "sub": {
+            "zh": "全球",
+            "en": "Global"
+          },
+          "direction": "neu"
+        },
+        {
+          "label": {
+            "zh": "VLSFO 均价",
+            "en": "VLSFO avg"
+          },
+          "value": "$860.9",
+          "sub": {
+            "zh": "全球",
+            "en": "Global"
+          },
+          "direction": "neu"
+        },
+        {
+          "label": {
+            "zh": "LSMGO 均价",
+            "en": "LSMGO avg"
+          },
+          "value": "$1284.4",
+          "sub": {
+            "zh": "全球",
+            "en": "Global"
+          },
+          "direction": "neu"
+        },
+        {
+          "label": {
+            "zh": "脱硫塔价差",
+            "en": "Scrubber spread"
+          },
+          "value": "$161.0",
+          "sub": {
+            "zh": "VLSFO−IFO380",
+            "en": "VLSFO−IFO380"
+          },
+          "direction": "up"
+        },
+        {
+          "label": {
+            "zh": "有效港口",
+            "en": "Active ports"
+          },
+          "value": "191",
+          "sub": {
+            "zh": "近30天",
+            "en": "30-day"
+          },
+          "direction": "neu"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "title_zh": "关键港口价格",
+      "title_en": "Key Ports",
+      "columns": [
+        {
+          "zh": "港口",
+          "en": "Port"
+        },
+        {
+          "zh": "区域",
+          "en": "District"
+        },
+        {
+          "zh": "IFO380",
+          "en": "",
+          "num": true
+        },
+        {
+          "zh": "VLSFO",
+          "en": "",
+          "num": true
+        },
+        {
+          "zh": "LSMGO",
+          "en": "",
+          "num": true
+        },
+        {
+          "zh": "价差",
+          "en": "Spread",
+          "num": true
+        }
+      ],
+      "rows": [
+        [
+          "SINGAPORE",
+          "SG",
+          {
+            "v": "$568.5"
+          },
+          {
+            "v": "$772.0"
+          },
+          {
+            "v": "$965.5"
+          },
+          {
+            "v": "$203.5"
+          }
+        ],
+        [
+          "SHANGHAI",
+          "CHINA",
+          {
+            "v": "$623.0"
+          },
+          {
+            "v": "$785.5"
+          },
+          {
+            "v": "$1020.5"
+          },
+          {
+            "v": "$162.5"
+          }
+        ],
+        [
+          "TIANJIN",
+          "CHINA",
+          {
+            "v": "$662.0"
+          },
+          {
+            "v": "$837.5"
+          },
+          {
+            "v": "$1075.0"
+          },
+          {
+            "v": "$175.5"
+          }
+        ],
+        [
+          "QINGDAO",
+          "CHINA",
+          {
+            "v": "$667.0"
+          },
+          {
+            "v": "$947.5"
+          },
+          {
+            "v": "$1225.0"
+          },
+          {
+            "v": "$280.5"
+          }
+        ],
+        [
+          "HONG KONG",
+          "CHINA",
+          {
+            "v": "$634.5"
+          },
+          {
+            "v": "$790.0"
+          },
+          {
+            "v": "$974.0"
+          },
+          {
+            "v": "$155.5"
+          }
+        ],
+        [
+          "BUSAN",
+          "KR",
+          {
+            "v": "$593.0"
+          },
+          {
+            "v": "$776.5"
+          },
+          {
+            "v": "$954.5"
+          },
+          {
+            "v": "$183.5"
+          }
+        ],
+        [
+          "TOKYO",
+          "JP",
+          {
+            "v": "$616.5"
+          },
+          {
+            "v": "$833.5"
+          },
+          {
+            "v": "$1123.0"
+          },
+          {
+            "v": "$217.0"
+          }
+        ],
+        [
+          "KAOHSIUNG",
+          "TW",
+          {
+            "v": "$775.0"
+          },
+          {
+            "v": "$815.0"
+          },
+          {
+            "v": "$1060.0"
+          },
+          {
+            "v": "$40.0"
+          }
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "title_zh": "中国港口专区",
+      "title_en": "China Ports",
+      "columns": [
+        {
+          "zh": "港口",
+          "en": "Port"
+        },
+        {
+          "zh": "区域",
+          "en": "District"
+        },
+        {
+          "zh": "IFO380",
+          "en": "",
+          "num": true
+        },
+        {
+          "zh": "VLSFO",
+          "en": "",
+          "num": true
+        },
+        {
+          "zh": "LSMGO",
+          "en": "",
+          "num": true
+        },
+        {
+          "zh": "价差",
+          "en": "Spread",
+          "num": true
+        }
+      ],
+      "rows": [
+        [
+          "BEILUN",
+          "CHINA",
+          {
+            "v": "$615.0"
+          },
+          {
+            "v": "$775.0"
+          },
+          {
+            "v": "$1000.0"
+          },
+          {
+            "v": "$160.0"
+          }
+        ],
+        [
+          "CAOFEIDIAN",
+          "CHINA",
+          {
+            "v": "$677.0"
+          },
+          {
+            "v": "$840.0"
+          },
+          {
+            "v": "$1060.0"
+          },
+          {
+            "v": "$163.0"
+          }
+        ],
+        [
+          "CHANGSHU",
+          "CHINA",
+          {
+            "v": "$667.0"
+          },
+          {
+            "v": "$835.0"
+          },
+          {
+            "v": "$1040.0"
+          },
+          {
+            "v": "$168.0"
+          }
+        ],
+        [
+          "CHIWAN",
+          "CHINA",
+          {
+            "v": "$627.0"
+          },
+          {
+            "v": "$820.0"
+          },
+          {
+            "v": "$1105.0"
+          },
+          {
+            "v": "$193.0"
+          }
+        ],
+        [
+          "DALIAN",
+          "CHINA",
+          {
+            "v": "$672.0"
+          },
+          {
+            "v": "$842.5"
+          },
+          {
+            "v": "$1085.0"
+          },
+          {
+            "v": "$170.5"
+          }
+        ],
+        [
+          "GUANGZHOU",
+          "CHINA",
+          {
+            "v": "$627.0"
+          },
+          {
+            "v": "$810.0"
+          },
+          {
+            "v": "$1095.0"
+          },
+          {
+            "v": "$183.0"
+          }
+        ],
+        [
+          "HONG KONG",
+          "CHINA",
+          {
+            "v": "$634.5"
+          },
+          {
+            "v": "$790.0"
+          },
+          {
+            "v": "$974.0"
+          },
+          {
+            "v": "$155.5"
+          }
+        ],
+        [
+          "HUANGPU",
+          "CHINA",
+          {
+            "v": "$627.0"
+          },
+          {
+            "v": "$810.0"
+          },
+          {
+            "v": "$1095.0"
+          },
+          {
+            "v": "$183.0"
+          }
+        ],
+        [
+          "JIANGYIN",
+          "CHINA",
+          {
+            "v": "$667.0"
+          },
+          {
+            "v": "$835.0"
+          },
+          {
+            "v": "$1040.0"
+          },
+          {
+            "v": "$168.0"
+          }
+        ],
+        [
+          "JINGTANG",
+          "CHINA",
+          {
+            "v": "$677.0"
+          },
+          {
+            "v": "$840.0"
+          },
+          {
+            "v": "$1060.0"
+          },
+          {
+            "v": "$163.0"
+          }
+        ],
+        [
+          "LANSHAN (LANQIAO)",
+          "CHINA",
+          {
+            "v": "$677.0"
+          },
+          {
+            "v": "$845.0"
+          },
+          {
+            "v": "$1070.0"
+          },
+          {
+            "v": "$168.0"
+          }
+        ],
+        [
+          "LIANYUNGANG",
+          "CHINA",
+          {
+            "v": "$672.0"
+          },
+          {
+            "v": "$840.0"
+          },
+          {
+            "v": "$1050.0"
+          },
+          {
+            "v": "$168.0"
+          }
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "title_zh": "Scrubber 价差排行",
+      "title_en": "Scrubber Spread Ranking",
+      "columns": [
+        {
+          "zh": "排名",
+          "en": "#",
+          "num": true
+        },
+        {
+          "zh": "港口",
+          "en": "Port"
+        },
+        {
+          "zh": "区域",
+          "en": "District"
+        },
+        {
+          "zh": "VLSFO−IFO380",
+          "en": "Spread",
+          "num": true
+        }
+      ],
+      "rows": [
+        [
+          {
+            "v": "1"
+          },
+          "BASRA",
+          "IQ",
+          {
+            "v": "$600.0",
+            "cls": "up"
+          }
+        ],
+        [
+          {
+            "v": "2"
+          },
+          "LA LIBERTAD",
+          "EC",
+          {
+            "v": "$496.0",
+            "cls": "up"
+          }
+        ],
+        [
+          {
+            "v": "3"
+          },
+          "GUAYAQUIL",
+          "EC",
+          {
+            "v": "$494.5",
+            "cls": "up"
+          }
+        ],
+        [
+          {
+            "v": "4"
+          },
+          "VALPARAISO",
+          "CL",
+          {
+            "v": "$417.0",
+            "cls": "up"
+          }
+        ],
+        [
+          {
+            "v": "5"
+          },
+          "SEATTLE",
+          "US",
+          {
+            "v": "$316.0",
+            "cls": "up"
+          }
+        ],
+        [
+          {
+            "v": "6"
+          },
+          "VANCOUVER",
+          "CA",
+          {
+            "v": "$304.5",
+            "cls": "up"
+          }
+        ],
+        [
+          {
+            "v": "7"
+          },
+          "BALBOA, PANAMA",
+          "PA",
+          {
+            "v": "$295.5",
+            "cls": "up"
+          }
+        ],
+        [
+          {
+            "v": "8"
+          },
+          "CRISTOBAL, PANAMA",
+          "PA",
+          {
+            "v": "$295.5",
+            "cls": "up"
+          }
+        ],
+        [
+          {
+            "v": "9"
+          },
+          "VANINO",
+          "RU",
+          {
+            "v": "$291.5",
+            "cls": "up"
+          }
+        ],
+        [
+          {
+            "v": "10"
+          },
+          "QINGDAO",
+          "CHINA",
+          {
+            "v": "$280.5",
+            "cls": "up"
+          }
+        ]
+      ]
+    },
+    {
+      "kind": "views",
+      "title_zh": "价格观点",
+      "title_en": "Market Views",
+      "items": [
+        {
+          "label": {
+            "zh": "价格水平",
+            "en": "Price level"
+          },
+          "title": {
+            "zh": "全球均价中性",
+            "en": "Price level"
+          },
+          "text": {
+            "zh": "IFO380 全球均价 $666.0/吨，VLSFO $860.9/吨，LSMGO $1284.4/吨。新加坡 IFO380 $568.5，鹿特丹 $532.5，富查伊拉 $539.0。",
+            "en": "Global averages: IFO380 $666.0, VLSFO $860.9, LSMGO $1284.4/t."
+          }
+        },
+        {
+          "label": {
+            "zh": "脱硫塔价差",
+            "en": "Scrubber spread"
+          },
+          "title": {
+            "zh": "经济性较好",
+            "en": "Scrubber spread"
+          },
+          "text": {
+            "zh": "全球 VLSFO−IFO380 平均价差 $161.0/吨（盈亏平衡参考约 $150/吨）。价差最大：BASRA $600.0，LA LIBERTAD $496.0。价差最小：MONTREAL $17.0。",
+            "en": "Average VLSFO−IFO380 spread ~$161.0/t (scrubber breakeven ≈ $150/t)."
+          }
+        },
+        {
+          "label": {
+            "zh": "区域价差",
+            "en": "Regional spread"
+          },
+          "title": {
+            "zh": "亚太价格整体高于欧洲",
+            "en": "Regional spread"
+          },
+          "text": {
+            "zh": "富查伊拉（$539.0）溢价最高，欧洲港口偏低（鹿特丹 $532.5，安特卫普 $520.0）。印度/巴西港口通常是全球价格洼地，适合途经时补油。",
+            "en": "Asia-Pacific prices generally run above Europe; see the key-port and China tables above."
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Ship & Bunker",
+    "NAVGreen"
+  ]
+}
