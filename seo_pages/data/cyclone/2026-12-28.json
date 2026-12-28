@@ -1,0 +1,105 @@
+{
+  "report_type": "cyclone",
+  "slug": "cyclone",
+  "date": "2026-12-28",
+  "type_zh": "全球热带气旋预警日报",
+  "type_en": "Global Tropical Cyclone Alert",
+  "headline": {
+    "zh": "2 个活跃热带系统",
+    "en": "2 active tropical system(s)"
+  },
+  "keywords": "台风,热带气旋,飓风,台风路径,航线避台,tropical cyclone,typhoon,hurricane,storm track",
+  "summary_zh": "2026-12-28 全球活跃热带系统 2 个。下方为各系统位置、强度、最近航线与航运影响,供避台航线规划。",
+  "summary_en": "On 2026-12-28, 2 active tropical system(s) are tracked. Position, intensity, the nearest shipping route and impact for each are summarized below for voyage avoidance.",
+  "sections": [
+    {
+      "kind": "cards",
+      "title_zh": "活跃系统概览",
+      "title_en": "Active Systems",
+      "items": [
+        {
+          "label": {
+            "zh": "活跃系统",
+            "en": "Active systems"
+          },
+          "value": "2",
+          "sub": {
+            "zh": "个",
+            "en": ""
+          },
+          "direction": "neu"
+        },
+        {
+          "label": {
+            "zh": "台风/飓风级",
+            "en": "Typhoon/Hurricane"
+          },
+          "value": "0",
+          "sub": {
+            "zh": "个",
+            "en": ""
+          },
+          "direction": "up"
+        },
+        {
+          "label": {
+            "zh": "最强风速",
+            "en": "Peak wind"
+          },
+          "value": "29",
+          "sub": {
+            "zh": "kn",
+            "en": "kn"
+          },
+          "direction": "neu"
+        },
+        {
+          "label": {
+            "zh": "预报路径点",
+            "en": "Forecast pts"
+          },
+          "value": "0",
+          "sub": {
+            "zh": "个",
+            "en": ""
+          },
+          "direction": "neu"
+        }
+      ]
+    },
+    {
+      "kind": "notes",
+      "title_zh": "各系统详情与航运影响",
+      "title_en": "Storm Details & Shipping Impact",
+      "items": [
+        {
+          "type": "neu",
+          "tag": {
+            "zh": "热带系统 · ZITA",
+            "en": "Tropical system · ZITA"
+          },
+          "text": {
+            "zh": "<strong>中心 -15.4°N, -149.2°E，中心风速约 29.0 节（亚热带风暴），气压 1002.0 hPa。</strong>移动方向/速度：SW / 1 kn。最近航线：墨西哥湾（约 4199 海里）。建议受影响航线船舶提前绕避，留足安全余量。",
+            "en": "<strong>Centre -15.4°N, -149.2°E, max wind ~29.0 kn (亚热带风暴), pressure 1002.0 hPa.</strong> Movement: SW / 1 kn. Nearest route: 墨西哥湾 (~4199 nm). Vessels on affected routes should divert early and keep ample margin."
+          }
+        },
+        {
+          "type": "neu",
+          "tag": {
+            "zh": "热带系统 · YANI",
+            "en": "Tropical system · YANI"
+          },
+          "text": {
+            "zh": "<strong>中心 -10.8°N, -162.1°E，中心风速约 25.0 节（亚热带风暴），气压 1004.0 hPa。</strong>移动方向/速度：ESE / 3 kn。最近航线：西太平洋（约 3484 海里）。建议受影响航线船舶提前绕避，留足安全余量。",
+            "en": "<strong>Centre -10.8°N, -162.1°E, max wind ~25.0 kn (亚热带风暴), pressure 1004.0 hPa.</strong> Movement: ESE / 3 kn. Nearest route: 西太平洋 (~3484 nm). Vessels on affected routes should divert early and keep ample margin."
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "NAVGreen 气象",
+    "NHC",
+    "IBTrACS"
+  ]
+}
