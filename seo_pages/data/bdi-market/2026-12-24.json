@@ -320,10 +320,10 @@
     }
   ],
   "fuel": {
-    "ifo380_avg": 666.7,
-    "vlsfo_avg": 863.7,
+    "ifo380_avg": 663.9,
+    "vlsfo_avg": 858.8,
     "mgo_avg": null,
-    "fresh_count": 191
+    "fresh_count": 189
   },
   "sources": [
     "Baltic Exchange",
