@@ -320,8 +320,8 @@
     }
   ],
   "fuel": {
-    "ifo380_avg": 663.9,
-    "vlsfo_avg": 858.8,
+    "ifo380_avg": 661.3,
+    "vlsfo_avg": 853.5,
     "mgo_avg": null,
     "fresh_count": 189
   },
